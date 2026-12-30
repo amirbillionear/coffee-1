@@ -1,0 +1,6 @@
+{
+  "name": "اوت و امبر — ریزش در مارپیچ",
+  "description": "تجربه تعاملی برشته‌کاری قهوه با پاشش مارپیچ کهربایی، فیلم اسکرول‌محور عصاره‌گیری کرما و چرخ‌وفلک سه‌بعدی شش قهوه تک‌خاستگاه.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
